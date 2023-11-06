@@ -19,7 +19,7 @@ One of the first games I researched was Kingdom Hearts due to the "Wonderland" w
 ![image](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/a9e55282-f904-4ecb-bc93-77b868b58d4d)
 ![Screenshot 2023-11-06 133413](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/00409838-04ea-4535-b176-9dc7e73ba872)
 
-The next game I looked at was Alice: Madness Returns. I liked the gothic visuals in the game and wanted to replicate specific elements in the visual design for my level. 
+The next game I looked at was Alice: Madness Returns. I liked the gothic visuals in the game and wanted to replicate specific elements in the visual design for my level. These visuals are important for me because they helped me figure out how I want my level to look. It also gave me a greater understanding of the profound designs involved with Alice in Wonderland inspired games. I watched YouTube videos in order to help me understand how the player navigates through "Queensland" which is the Queen of Heart's kingdom. I analyzed the spaces in the area and noted how it was designed to make players do specific things to enhance the gameplay and encourage full use of the map. 
 
 ![image](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/477ad484-61cb-407a-8afa-38bc2940d7fb)
 ![image](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/b4f1c10b-bd3f-4f97-9737-fa90c0c0c9a9)
@@ -29,3 +29,4 @@ The next game I looked at was Alice: Madness Returns. I liked the gothic visuals
 
 
 # Moodboard
+For my mood board, I wanted to pinpoint specific experience goals such as creating an eerie environment for the player, creating a visually disturbing space that gets more unsettling the more the player explores it, and setting a dark atmosphere. I used reference imagery from the game Alice: Madness Returns as well as other images I found to help set the mood for the level I want to create. 
