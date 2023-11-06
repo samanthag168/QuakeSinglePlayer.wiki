@@ -10,7 +10,15 @@ Links to WADS:
 [Quaddicted](https://www.quaddicted.com/files/wads/)
 
 # Real Word References 
-I wanted to create a palace with a garden and maze. I had to research real palaces and their architecture to study the spaces.
+I wanted to create a palace with a garden and maze. I had to research real palaces and their architecture to study the spaces. I chose to research the palace of Versailles, I felt like this palace had architectural features that I admired and wanted to use in my game. It's also a place that I've visited in person. I felt like the palace gardens are a good reference as well.  
+
+![image](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/1fa534d6-e77b-43ab-ae0a-aaf5531f1be1)
+![image](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/1084edee-9dc2-424e-85d4-e025a560f54f)
+![image](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/f29f35a3-1f56-480b-9be2-a3dc7ab7ac23)
+![image](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/804b23cf-cb21-462f-b400-a7186fca13b7)
+
+
+
 
 # Game References 
 I gathered references from other games to get a clear idea on how real-world structures play out in games. I also researched Alice in wonderland inspired areas in games in order to get inspiration for my design and texturing. 
