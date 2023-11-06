@@ -20,6 +20,7 @@ One of the first games I researched was Kingdom Hearts due to the "Wonderland" w
 ![Screenshot 2023-11-06 133413](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/00409838-04ea-4535-b176-9dc7e73ba872)
 
 The next game I looked at was Alice: Madness Returns. I liked the gothic visuals in the game and wanted to replicate specific elements in the visual design for my level. 
+
 ![image](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/477ad484-61cb-407a-8afa-38bc2940d7fb)
 ![image](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/b4f1c10b-bd3f-4f97-9737-fa90c0c0c9a9)
 ![image](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/539b8373-a94d-4a79-ba11-982dbd950ffd)
