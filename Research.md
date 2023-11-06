@@ -14,7 +14,7 @@ I wanted to create a palace with a garden and maze. I had to research real palac
 
 # Game References 
 I gathered references from other games to get a clear idea on how real-world structures play out in games. I also researched Alice in wonderland inspired areas in games in order to get inspiration for my design and texturing. 
-One of the first games I researched was Kingdom Hearts due to the "Wonderland" world in the game. The first thing I noted was the scaling, some areas made Sora mini while objects in the space were significantly bigger. I also noted how the maze was made, the maze looked very hectic and featured a lot of hearts to match the Queen of Hearts. I wanted my level to be a bloody take on the Queen of Hearts's castle so I took note of the way the hedge maze was set up. 
+One of the first games I researched was Kingdom Hearts due to the "Wonderland" world in the game. The first thing I noted was the scaling, some areas made Sora mini while objects in the space were significantly bigger. I also noted how the maze was made, the maze looked very hectic and featured a lot of hearts to match the Queen of Hearts. I wanted my level to be a bloody take on the Queen of Hearts's castle, so I took note of the way the hedge maze was set up. 
 
 ![image](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/a9e55282-f904-4ecb-bc93-77b868b58d4d)
 ![Screenshot 2023-11-06 133413](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/00409838-04ea-4535-b176-9dc7e73ba872)
