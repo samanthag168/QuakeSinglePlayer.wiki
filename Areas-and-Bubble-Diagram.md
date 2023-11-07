@@ -5,6 +5,8 @@ Since my map is going to be a bloody Alice in wonderland map, I decided to make 
 ### Queen's Maze
 The Queen's Maze is a hedge maze that the player must go through to reach the palace. There are going to be dead ends and enemy encounters where you least expect it. The maze is essentially the queen's garden. 
 
+![Screenshot 2023-11-07 114949](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/59fada9b-c5c3-400b-b352-99f78d61c2ec)
+
 ### Palace of Hearts
 The Palace of Hearts is the Queen's domain. Despite this, the Palace is in ruins indicating how poorly kept it is. The palace is covered in blood stains due to the Queen's temper and the blood shed that occurs in the palace every day. The palace doors lock the player in and forces them to find a way out. 
 
@@ -14,8 +16,14 @@ Entrance into the Palace of Hearts, it's one of the largest rooms in the palace 
 ### Portrait Rooms
 The portrait rooms show the many paintings the queen has in her palace as well as other decor and furniture she has. In the rooms, the player can find the key that unlocks the throne room. 
 
+![Screenshot 2023-11-07 114554](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/d577b71d-0154-44e4-87a9-b63006386cd9)
+![Screenshot 2023-11-07 114659](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/21dbd1ca-19fb-4bdf-94e8-fd9edafa44ee)
+![Screenshot 2023-11-07 114808](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/c67639f6-f470-4aa0-82de-16202cffaf6a)
+
 ### Throne Room 
 The throne room is where the Queen of Hearts and her guards resides. This room is bloody and full of gutsy textures. The throne room may have the only way out for the player. 
+
+![Screenshot 2023-11-07 115052](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/d0a52f70-2978-4813-8319-c73f36b3d399)
 
 # Gameplay 
 
