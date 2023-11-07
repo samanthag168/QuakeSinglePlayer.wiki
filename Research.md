@@ -35,6 +35,7 @@ The next game I looked at was Alice: Madness Returns. I liked the gothic visuals
 ![image](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/73a46d01-2b75-4347-a71b-adfa7b87d2a4)
 ![image](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/45a5fe7b-4d59-4269-baf7-944bf5043516)
 
+![markup](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/c15c30cd-8097-4d1a-843b-c46355bb086b)
 
 # Moodboard
 For my mood board, I wanted to pinpoint specific experience goals such as creating an eerie environment for the player, creating a visually disturbing space that gets more unsettling the more the player explores it, and setting a dark atmosphere. I used reference imagery from the game Alice: Madness Returns as well as other images I found to help set the mood for the level I want to create. 
