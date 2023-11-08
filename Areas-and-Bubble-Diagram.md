@@ -13,6 +13,9 @@ The Palace of Hearts is the Queen's domain. Despite this, the Palace is in ruins
 ### Great Hall
 Entrance into the Palace of Hearts, it's one of the largest rooms in the palace and features a long hallway. Although it's one of the main rooms of the palace, it's all bloody and in ruins. Broken pillars and floors cover the room. After the combat encounters, the player can get health pickups and a weapon upgrade. 
 
+### Doll Room
+The doll room is where the Queen hangs up corpses, her "dolls". This room is her torture room where she keeps anyone that condemns her. 
+
 ### Portrait Rooms
 The portrait rooms show the many paintings the queen has in her palace as well as other decor and furniture she has. In the rooms, the player can find the key that unlocks the throne room. 
 
@@ -31,7 +34,9 @@ Queen's Maze: Start of Level; little to no enemies to allow player to get used t
 
 Palace of Hearts: Big doors welcome the player inside the palace. Doors behind player close off, there's no way out. Two combat encounters with enemies. Introduce player to Knights.  
 
-Great Hall: Four combat encounters. Introduce player to Enforcers. There will be a staircase that brings players to the portrait rooms. 
+Great Hall: Four combat encounters. Introduce player to Enforcers. There will be a staircase that brings players to the portrait rooms and Doll Room. 
+
+Doll Room: One combat encounter. Enemies hide behind the bookshelves and large toy blocks. 
 
 Portrait Rooms: Two combat encounters. Introduce Death Knights. Player must find a key in the portrait rooms in order to unlock access to the Throne Room. 
 
@@ -39,3 +44,8 @@ Throne Room: Three combat encounters with Death knights and Knights. Players rec
 
 # Bubble Diagram
 I made a bubble diagram of areas on my map and how the gameplay flow will be. For the different areas on my map, I knew I wanted to include a hedge maze, portrait room inside the palace, bed chambers, great hall, undercrofts, and a chapel. 
+
+![Quake Bubble diagram (1)](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/38632e14-f827-421c-9827-c177564f9413)
+
+
+
