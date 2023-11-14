@@ -1,4 +1,4 @@
-Below you'll find rough 2D top-down map and walkthroughs of the rooms in my level. The numbers indicate the steps in the gameplay walkthrough. On the side there is a key that helps understand the content in the top-down map. I used adobe illustrator to make the 2D top-down maps. 
+Below you'll find rough 2D top-down map and walkthroughs of the rooms in my level. The numbers indicate the steps in the gameplay walkthrough. On the side there is a key that helps understand the content in the top-down map. I used adobe illustrator and adobe photoshop to make the 2D top-down maps. 
 
 # DOLL ROOM WALKTHROUGH 
 
@@ -17,3 +17,13 @@ Below you'll find rough 2D top-down map and walkthroughs of the rooms in my leve
 5. The player uses the key to unlock the entrance to the secret room. 
 
 6. Once inside the secret room, the player can obtain a special item they can use for the next room (special item TBD) 
+
+# PORTRAIT ROOMS WALKTHROUGH
+
+![Walktrhough2 copy](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/805fc46f-31b9-4e6f-9f17-b540c5c27b67)
+
+**Walkthrough:**
+
+1. The player goes up the staircase to the entrance of the portrait rooms. 
+
+2. Once the player enters the portrait rooms, there will be an enemy encounter.  
