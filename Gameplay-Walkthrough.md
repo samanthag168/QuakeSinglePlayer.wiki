@@ -32,7 +32,7 @@ Below you'll find rough 2D top-down map and walkthroughs of the rooms in my leve
 
 4. The player will reach the biggest portrait room, after they enter the room, the doors will automatically close behind them. 
 
-5.The player will not be able to escape the room and will be forced to fight one death knight and one grunt.   
+5. The player will not be able to escape the room and will be forced to fight one death knight and one grunt.   
 
 6. After the player defeats the enemies in the room, the door to the narrow corridors will open and player will be able to enter. There are sharp turns in the hallway that will make it hard for the player to see the enemy encounters in the hallway. 
 
@@ -42,7 +42,7 @@ Below you'll find rough 2D top-down map and walkthroughs of the rooms in my leve
 
 9. When the button is pressed, the secret room door opens and players can enter. 
 
-10. The player has to defeat the next encounters in order to find what opens the cage to the key. The enemies in this room are a mix of grunts, enforcers, and one death knight. 
+10. The player has to defeat the next encounters in order to find what opens the cage to the key. The enemies in this room are a mix of grunts, enforcers, and one death knight. If the player takes the wrong route and reaches the dead end, they'll be rewarded with armor that can be used to protect them from the boss in the throne room. 
 
 11. Once the player defeats the encounters in the room, they can press the button and watch the cage open through a window in the secret room. 
 
