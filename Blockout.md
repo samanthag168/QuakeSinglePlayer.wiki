@@ -1,5 +1,6 @@
 # First Greybox Pass
 Here is a video overview of my first grey box pass: [greybox video](https://youtu.be/uRHf_jM6Qsk) 
+
 This video goes through the different areas I created as well as the gameplay in those areas. I explained my thought process and how each area plays a role gameplay wise, for instance, the great hall introduces players to enforcers. 
 
 When players start the game, they start outside the palace in the hedge maze. This area is meant to be an easy starting area with minimal enemy encounters. There are a lot of dead ends, but players are rewarded with pickups even if they reach a dead end. Once they reach the end of the hedge maze there are a few doors the player must enter through in order to get into the castle. The last door has to be opened with a button, I made sure this is opened when the player is ready to progress because of the difficulty spike in the next enemy encounter. 
