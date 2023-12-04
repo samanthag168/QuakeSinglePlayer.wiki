@@ -1,0 +1,13 @@
+# Iteration after first playtest and Video
+
+After playtesting, I realized it was easy for players to retreat to the door when they reach an area instead of going inside the area and allowing the door to lock them into the room. To overcome this challenge, I had to put cover in front of the door for the doll room and then I also made enemies face away from the player and walk in a path away from the player, so they do not immediately see the player enter the room. Then, I placed a trigger far from the door that alerted enemies of the player and made them attack the player. I also placed more weapons around the map so the player does not feel forced to use just the shotgun and the nail gun. 
+
+![Screenshot 2023-12-04 142855](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/7ff8a35d-41d9-4b9e-bb3d-06651f926bf1)
+
+I placed cover in front of the door (dark grey box) in order to give player's confidence in entering the room because they cannot see the enemies behind the cover. 
+
+![Screenshot 2023-12-04 142908](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/fa0e1341-9388-40f3-bdb3-7d04c83916df)
+
+I put a trigger that's impossible for the player to avoid, in order to ensure that all the enemies in the room are triggered. 
+
+![Screenshot 2023-12-04 142945](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/5a9117b1-5ae1-442d-862c-d7be6128225d)
