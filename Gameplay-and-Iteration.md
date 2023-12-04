@@ -13,3 +13,5 @@ I placed cover in front of the door (dark grey box) in order to give player's co
 I put a trigger that's impossible for the player to avoid, in order to ensure that all the enemies in the room are triggered. 
 
 ![Screenshot 2023-12-04 142945](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/5a9117b1-5ae1-442d-862c-d7be6128225d)
+
+In addition, I added a secret area in the maze to reward players if they reach a dead end, in this secret area they got the super shot gun. Similarly, in the doll room originally, I had a door in the wall that would lead to the secret room. However, I changed this and instead put a block that I will texture to look like a bookshelf. This block is placed in front of the doorway and will move to reveal the secret room behind it. 
