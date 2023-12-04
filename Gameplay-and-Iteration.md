@@ -1,4 +1,6 @@
-# Iteration after first playtest and Video
+# Gameplay after Iteration
+
+# Iteration after first playtest
 
 After playtesting, I realized it was easy for players to retreat to the door when they reach an area instead of going inside the area and allowing the door to lock them into the room. To overcome this challenge, I had to put cover in front of the door for the doll room and then I also made enemies face away from the player and walk in a path away from the player, so they do not immediately see the player enter the room. Then, I placed a trigger far from the door that alerted enemies of the player and made them attack the player. I also placed more weapons around the map so the player does not feel forced to use just the shotgun and the nail gun. 
 
