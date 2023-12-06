@@ -1,8 +1,11 @@
 # Gameplay after Iteration
+The video for my gameplay iterations is: [here](https://youtu.be/0HNSm_QvlfM)
+
+I fixed issues with the doors not opening or doors opening at inappropriate times. I also put more ammo pickups, so players don't feel like they are forced to utilize just the shotgun if they run out of ammo for the nail gun. Other changes are explained in the video! 
 
 # Iteration after first playtest
 
-After playtesting, I realized it was easy for players to retreat to the door when they reach an area instead of going inside the area and allowing the door to lock them into the room. To overcome this challenge, I had to put cover in front of the door for the doll room and then I also made enemies face away from the player and walk in a path away from the player, so they do not immediately see the player enter the room. Then, I placed a trigger far from the door that alerted enemies of the player and made them attack the player. I also placed more weapons around the map so the player does not feel forced to use just the shotgun and the nail gun. 
+After playtesting, I realized it was easy for players to retreat to the door when they reach an area instead of going inside the area and allowing the door to lock them into the room. To overcome this challenge, I had to put cover in front of the door for the doll room and then I also made enemies face away from the player and walk in a path away from the player, so they do not immediately see the player enter the room. Then, I placed a trigger far from the door that alerted enemies of the player and made them attack the player. I also placed more weapons around the map so the player does not feel forced to use just the shotgun. 
 
 ![Screenshot 2023-12-04 142855](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/7ff8a35d-41d9-4b9e-bb3d-06651f926bf1)
 
