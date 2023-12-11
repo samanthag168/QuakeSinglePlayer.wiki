@@ -1,0 +1,5 @@
+# Texturing
+
+For my textures I took textures from Quaddicted that best fit the look I wanted for my level. For my texturing process, I ended up using textures mostly from the "Alice" texture collection and I looked up reference imagery and watched videos from the game "American Mcgee's Alice". I also looked at my mood board and reference art I gathered in order to help me pick textures I want. I waited to add textures until after I finished grey boxing and playtesting in order to save time in case I had to iterate, or I had more ideas. I followed a few of John Romero's texture design rules, such as, being strict about texture alignment, changing floor height when changing floor textures, putting border textures between different wall segments and doorways. It was hard to find wall and ceiling textures that look good together, so I had to experiment with different textures for rooms until I found what I liked. 
+
+# Lighting
