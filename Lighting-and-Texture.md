@@ -4,7 +4,7 @@ For my textures I took textures from Quaddicted that best fit the look I wanted 
 
 # Lighting
 
-I started lighting after I textured the whole map. For my process, I started with darker light settings and then went lighter depending on how it looked. I worked on lighting one room at a time and made some areas darker intentionally to create an atmosphere for the room. The second floor of the Palace is intentionally darker in order to reflect the dark textures I used. 
+I started lighting after I textured the whole map. For my process, I started with darker light settings and then went lighter depending on how it looked. I worked on lighting one room at a time and made some areas darker intentionally to create an atmosphere for the room. The second floor of the Palace is intentionally darker in order to reflect the dark textures I used. I placed a few torches for decoration and atmospheric lighting and then set the style to 5 so that the light gently pulses. 
 
 # In Engine Images
 
