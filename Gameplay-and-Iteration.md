@@ -20,3 +20,6 @@ I put a trigger that's impossible for the player to avoid, in order to ensure th
 In addition, I added a secret area in the maze to reward players if they reach a dead end, in this secret area they got the super shot gun. Similarly, in the doll room originally, I had a door in the wall that would lead to the secret room. However, I changed this and instead put a block that I will texture to look like a bookshelf. This block is placed in front of the doorway and will move to reveal the secret room behind it. 
 
 Additionally, I made the doll room bigger in order to improve the atmosphere of the room. 
+
+# Second playtest iterations 
+After my second playtest I added a few changes to my map, I fixed any texture issues with door textures being stretched out too much. Similarly, I made the doors skinnier, so they do not clip through the wall when opened. I also added more secrets to my map and placed good pickups strategically in order to make exploration more rewarding to players. 
