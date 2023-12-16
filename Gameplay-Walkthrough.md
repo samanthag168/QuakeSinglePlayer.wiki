@@ -1,6 +1,8 @@
 # Video Walkthrough
 Below is a video walkthrough of my map. All of the changes I made after my second playtest is added and this is the finalized playthrough. 
 
+[Walkthrough video](https://youtu.be/NXnE146nqYI)
+
 
 Below you'll find rough 2D top-down map and walkthroughs of the rooms in my level. The numbers indicate the steps in the gameplay walkthrough. On the side there is a key that helps understand the content in the top-down map. I used adobe illustrator and adobe photoshop to make the 2D top-down maps. 
 
