@@ -22,4 +22,4 @@ In addition, I added a secret area in the maze to reward players if they reach a
 Additionally, I made the doll room bigger in order to improve the atmosphere of the room. 
 
 # Second playtest iterations 
-After my second playtest I added a few changes to my map, I fixed any texture issues with door textures being stretched out too much. Similarly, I made the doors skinnier, so they do not clip through the wall when opened. I also added more secrets to my map and placed good pickups strategically in order to make exploration more rewarding to players. 
+After my second playtest I added a few changes to my map, I fixed any texture issues with door textures being stretched out too much or brushes that were missing any textures. Similarly, I made the doors skinnier, so they do not clip through the wall when opened. I also added more secrets to my map and placed good pickups strategically in order to make exploration more rewarding to players. I also deleted pickups because I felt there were too many in my map which made the map too easy. 
