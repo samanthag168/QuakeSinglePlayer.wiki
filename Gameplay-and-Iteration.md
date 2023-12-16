@@ -23,3 +23,11 @@ Additionally, I made the doll room bigger in order to improve the atmosphere of 
 
 # Second playtest iterations 
 After my second playtest I added a few changes to my map, I fixed any texture issues with door textures being stretched out too much or brushes that were missing any textures. Similarly, I made the doors skinnier, so they do not clip through the wall when opened. I also added more secrets to my map and placed good pickups strategically in order to make exploration more rewarding to players. I also deleted pickups because I felt there were too many in my map which made the map too easy. 
+![Screenshot 2023-12-16 125115](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/3c11a071-afa6-4618-aea5-fd2328a66e69)
+![Screenshot 2023-12-16 125123](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/88aaef45-6a5a-4a4a-aabc-ae9015e06613)
+Secret Area within the Maze tunnels. This area can be accessed by shooting one of the light fixtures above the entrance of the maze. The player will get a big ammo pack when they find this secret. 
+![Screenshot 2023-12-16 125142](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/c58948ba-29e7-4818-8a2d-2f5c7c486382)
+![Screenshot 2023-12-16 125149](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/40da23d4-847f-4153-814c-467fb6355e4c)
+Another secret area in the maze that can be found by shooting a light fixture above the secret door. The player will get a big health pack from finding this secret. 
+![Screenshot 2023-12-16 125355](https://github.com/samanthag168/QuakeSinglePlayer/assets/90341346/e9e3026a-0fcf-46c6-a33b-c39f740393ad)
+Big ammo pack can be found in the balcony area of the Great Hall. This rewards players for exploring the Great Hall. 
